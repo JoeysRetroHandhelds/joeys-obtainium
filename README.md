@@ -34,6 +34,8 @@ Some apps may have multiple choices when trying to install in Obtainium, here's 
   - **No setup guide yet**  
 - **[Eden (Switch Emulator)](https://eden-emu.dev/download)**
   - **[Eden Setup Guide](https://www.joeysretrohandhelds.com/guides/switch-emulators-on-android-setup-guide/)**
+- **[Joey64 (N64 Emulator)](https://github.com/JoeysRetroHandhelds/Joey64)**
+  - **[Joey64 Setup Guide](https://www.joeysretrohandhelds.com/guides/joey64-setup-guide/)**
 - **[hakuX (XBOX Emulator)](https://github.com/rfandango/hakuX)**
   - **[hakuX Setup Guide](https://www.joeysretrohandhelds.com/guides/hakux-setup-guide/)**
 - **[PPSSPP (PSP Emulator)](https://www.ppsspp.org/download/)**
